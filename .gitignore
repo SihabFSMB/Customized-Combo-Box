@@ -1,0 +1,14 @@
+.qtcreator/
+
+build/
+
+ ----- CMake Build Files -----
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+Makefile
+build/
+build-*/
+compile_commands.json
+CTestTestfile.cmake
+_install/
